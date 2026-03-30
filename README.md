@@ -10,7 +10,9 @@
   <a href="https://nousresearch.com"><img src="https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge" alt="Built by Nous Research"></a>
 </p>
 ---
+
 # Hermes Agent ☤
+
 ---
 
 ## Table of Contents
